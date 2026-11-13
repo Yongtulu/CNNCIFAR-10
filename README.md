@@ -150,4 +150,3 @@ Execute each cell in order to complete the full training and evaluation pipeline
 
 - [CIFAR-10 Official Site](https://www.cs.toronto.edu/~kriz/cifar.html)
 - [PyTorch Official Documentation](https://pytorch.org/docs/)
-- Karen Simonyan & Andrew Zisserman, *Very Deep Convolutional Networks for Large-Scale Image Recognition* (VGGNet, 2014)
